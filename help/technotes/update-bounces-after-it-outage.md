@@ -8,12 +8,12 @@ role: Admin
 level: Beginner
 TQID: 'https://experienceleague.adobe.com/hPHB9s3PH7E9L3omZMTWZA2ZB0d1JS5vEfawQOjnBLw'
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -29,12 +29,12 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d66463b8c8097e19fd50b9b033e6b21165d7e8c9
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
 source-wordcount: '467'
 ht-degree: 47%
 ---
-# Aktualisieren falscher Hardbounces nach einem Ausfall von Italia Online {#update-bounce-italia}
+# Aktualisierung falscher Hardbounces nach einem Ausfall von Italia Online {#update-bounce-italia}
 
 ## Kontext{#outage-context}
 
@@ -66,7 +66,7 @@ Gemäß der Standardlogik für die Behandlung von Bounces hat Adobe Campaign die
 Um die Empfängerinnen und Empfänger zu finden, die von diesem Problem betroffen waren, oder für den Fall, dass dies bei einem anderen ISP erneut auftritt, lesen Sie bitte die folgenden Anweisungen:
 
 * Informationen zu Campaign Classic v7 und Campaign v8 finden Sie [dieser Seite](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/understanding-quarantine-management.html?lang=en#unquarantine-bulk){_blank}.
-* Informationen zu Campaign Standard finden Sie [dieser Seite](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=de#unquarantine-bulk){_blank}.
+* Informationen zu Campaign Standard finden Sie [dieser Seite](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=en#unquarantine-bulk){_blank}.
 
 ### Adobe Journey Optimizer{#ajo-update}
 
@@ -74,5 +74,5 @@ Gemäß der Standardlogik zur Handhabung von Bounces hat Adobe Journey Optimizer
 
 Nach der Identifizierung können diese Adressen manuell mithilfe der Schaltfläche **[!UICONTROL Löschen“ aus der]** entfernt werden. Diese Adressen können dann in zukünftige E-Mail-Kampagnen aufgenommen werden.
 
-Weiterführende Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/docs/journey-optimizer/using/configuration/monitor-reputation/manage-suppression-list.html?lang=de#remove-from-suppression-list){_blank}.
+Weiterführende Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/docs/journey-optimizer/using/configuration/monitor-reputation/manage-suppression-list.html#remove-from-suppression-list){_blank}.
 

@@ -10,12 +10,12 @@ team: ACS
 exl-id: ffacc1b1-bf3f-466e-9a1d-63aad4d2ec45
 TQID: https://experienceleague.adobe.com/qandgsfuAA4E9uHfZ0jrgpkjs-kt9Izs8k-HvtgDF7A
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -36,13 +36,11 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 495
+source-wordcount: '495'
 ht-degree: 100%
-
 ---
-
 # Spam-Fallen
 
 Spam-Fallen dienen dazu, E-Mails von betrügerischen Absendern oder solchen, die sich nicht an Best Practices für E-Mails halten, zu identifizieren. Die E-Mail-Adresse der Spam-Falle wird im Allgemeinen nicht veröffentlicht und ist kaum zu identifizieren. Die Zustellung von E-Mails an Spam-Fallen kann Ihre Reputation abhängig von der Art der Falle und dem ISP unterschiedlich stark beeinträchtigen. Weitere Informationen zu den verschiedenen Arten von Spam-Fallen finden Sie in den folgenden Abschnitten.
@@ -51,11 +49,11 @@ Spam-Fallen dienen dazu, E-Mails von betrügerischen Absendern oder solchen, die
 
 Recycelte Spam-Fallen sind Adressen, die einmal gültig waren, aber nicht mehr verwendet werden. Eine wichtige Möglichkeit, Listen so sauber wie möglich zu halten, besteht darin, regelmäßig E-Mails an Ihre gesamte Liste zu senden und abgewiesene E-Mails entsprechend zu unterdrücken. Auf diese Weise können ungültige E-Mail-Adressen unter Quarantäne gestellt und der weiteren Verwendung entzogen werden.
 
-In einigen Fällen kann eine Adresse innerhalb von 30 Tagen den Status &quot;Recycelt&quot; erhalten. Regelmäßiges Senden ist ein wichtiger Aspekt guter Listenhygiene, ebenso wie das regelmäßige Unterdrücken inaktiver Benutzer. **Kampagnen zur Rückgewinnung** werden typischerweise im Rahmen von anspruchsvollen E-Mail-Marketing-Programmen durchgeführt. Mit dieser Kampagnenart kann der Absender versuchen, Benutzer zurückzugewinnen, die sonst nicht mehr angeschrieben werden würden.
+In einigen Fällen kann eine Adresse innerhalb von 30 Tagen recycelt werden. Regelmäßiges Senden ist ein wichtiger Aspekt guter Listenhygiene, ebenso wie das regelmäßige Ausschließen inaktiver Benutzender. **Kampagnen zur Rückgewinnung** werden typischerweise im Rahmen von anspruchsvollen E-Mail-Marketing-Programmen durchgeführt. Mit dieser Kampagnenart kann der Absender versuchen, Benutzer zurückzugewinnen, die sonst nicht mehr angeschrieben werden würden.
 
 ## Tippfehler
 
-Eine Tippfehler-Spam-Falle ist eine Adresse, die einen Rechtschreib- oder Formatfehler enthält. Dies ist häufig der Fall bei bekannten Rechtschreibfehlern von großen Domains wie Gmail (z. B.: gmial ist ein häufiger Tippfehler). ISPs und andere Betreiber von Blockierungslisten registrieren bekannte fehlerhafte Domains, die als Spam-Falle verwendet werden, um Spammer zu identifizieren und die Integrität des Absenders zu bestimmen. Der beste Weg, um Tippfehler-Spam-Fallen zu verhindern, ist die Verwendung eines **doppelten Anmeldeverfahrens** für die Erfassung in einer Liste.
+Eine Tippfehler-Spam-Falle ist eine Adresse, die einen Rechtschreib- oder Formatfehler enthält. Dies ist häufig der Fall bei bekannten Rechtschreibfehlern von großen Domains wie Gmail (z. B. gmial ist ein häufiger Tippfehler). ISPs und andere Betreiber bzw. Betreiberinnen von Blockierungslisten registrieren bekannte fehlerhafte Domains, die als Spam-Falle verwendet werden, um Spammer zu identifizieren und die Reputation des Absenders zu messen. Der beste Weg, um Tippfehler-Spam-Fallen zu verhindern, ist die Verwendung eines **doppelten Anmeldeverfahrens** für die Erfassung in einer Liste.
 
 ## Pristine
 

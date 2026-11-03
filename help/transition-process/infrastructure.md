@@ -12,12 +12,12 @@ team: ACS
 exl-id: 4025d95c-cc77-4e0c-9904-aaf60019b18c
 TQID: https://experienceleague.adobe.com/FWlVtNGACEM6dKsnYQJU-z04mP902M5EXZmxxsKDyqU
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b0bb9048-d951-48d8-8232-45cf248a7e27
     internal-label: Forms
@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 923
+source-wordcount: '923'
 ht-degree: 2%
-
 ---
-
 # Infrastruktur
 
 Eine erfolgreiche Zustellbarkeit hängt von einer soliden Grundlage ab. E-Mail-Infrastruktur ist ein Kernelement. Eine ordnungsgemäß aufgebaute E-Mail-Infrastruktur besteht aus mehreren Komponenten, nämlich Domain(s) und IP-Adresse(n). Diese Komponenten sind wie die Maschinen hinter den E-Mails, die Sie senden, und sie sind oft der Anker für den Versand von Reputation. Berater für Zustellbarkeit stellen sicher, dass diese Elemente während der Implementierung ordnungsgemäß eingerichtet werden. Aufgrund des Reputationselements ist es jedoch wichtig, dass Sie über dieses grundlegende Verständnis verfügen.
@@ -98,11 +96,11 @@ Authentifizierung ist der Prozess, den ISPs verwenden, um die Identität eines A
 **Kampagne**
 
 * Wie Sie eine Subdomain vollständig an Adobe Campaign Classic oder Standard delegieren, erfahren Sie in [diesem Abschnitt](/help/additional-resources/ac-domain-name-setup.md).
-* [Control Panel: Vollständige Subdomain-Delegierung (Tutorial)](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=de) - *Erfahren Sie, wie Sie eine Subdomain vollständig an Adobe Campaign Classic delegieren.*
-* [Control Panel: Vollständige Subdomain-Delegierung (Tutorial)](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=de) - *Erfahren Sie, wie Sie eine Subdomain vollständig an Adobe Campaign Standard delegieren.*
-* Weitere Informationen zur Implementierung einer Feedback-Schleife für eine Campaign Classic-Instanz finden Sie [&#x200B; (diesem Abschnitt](/help/additional-resources/acc-technical-recommendations.md#feedback-loop-acc).
+* [Control Panel: Vollständige Subdomain-Delegierung (Tutorial)](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *Erfahren Sie, wie Sie eine Subdomain vollständig an Adobe Campaign Classic delegieren.*
+* [Control Panel: Vollständige Subdomain-Delegierung (Tutorial)](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *Erfahren Sie, wie Sie eine Subdomain vollständig an Adobe Campaign Standard delegieren.*
+* Weitere Informationen zur Implementierung einer Feedback-Schleife für eine Campaign Classic-Instanz finden Sie [ (diesem Abschnitt](/help/additional-resources/acc-technical-recommendations.md#feedback-loop-acc).
 
 ## Weitere Ressourcen
 
-* Weitere Informationen zu den Authentifizierungsmethoden von SPF, DKIM und DMARC finden Sie [&#x200B; (diesem Abschnitt](/help/additional-resources/authentication.md).
-* Weitere Informationen zur Verbesserung der E-Mail-Reputation mit IP-Warming finden [&#x200B; in diesem Abschnitt](/help/additional-resources/increase-reputation-with-ip-warming.md).
+* Weitere Informationen zu den Authentifizierungsmethoden von SPF, DKIM und DMARC finden Sie [ (diesem Abschnitt](/help/additional-resources/authentication.md).
+* Weitere Informationen zur Verbesserung der E-Mail-Reputation mit IP-Warming finden [ in diesem Abschnitt](/help/additional-resources/increase-reputation-with-ip-warming.md).

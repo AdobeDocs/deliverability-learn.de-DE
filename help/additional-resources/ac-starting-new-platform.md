@@ -8,12 +8,12 @@ team: ACS
 exl-id: 6c9ade01-3052-4311-af80-888294820024
 TQID: https://experienceleague.adobe.com/cQa5nOTSJwxDGX-QkXGez5dpm5N-8I7QZ-LsEW0FRLo
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 680
+source-wordcount: '682'
 ht-degree: 41%
-
 ---
-
 # Einrichten einer neuen Plattform {#starting-new-platform}
 
 Die Aufrechterhaltung der Reputation Ihrer Domain und IP-Adresse ist beim Einrichten einer neuen Plattform für die Verwendung mit Adobe Campaign von entscheidender Bedeutung.
@@ -70,9 +68,9 @@ Nachfolgend sind die wichtigsten Grundsätze aufgeführt, die beim Start einer n
 * Wenn Sie über solche Daten verfügen, **importieren Sie ungültige Adressen in die Quarantänetabelle**.
 Der Start einer Plattform erfolgt häufig, wenn eine Liste von Adressen zum ersten Mal verwendet wird und diese möglicherweise nicht vollständig qualifiziert sind. Wenn Sie an ungültige Adressen oder an Honigtopf-Adressen senden, trägt dies dazu bei, die Reputation der Plattform zu verringern.
 
-   * Wenn Sie eine Liste ungültiger Adressen haben, ist es in Ihrem Interesse, diese in die Quarantänetabelle zu importieren, bevor Sie sie zum ersten Mal senden. Die Quarantänetabelle ist über die Menüs **[!UICONTROL Administration > Kampagnenverwaltung > Unzustellbarkeitsverwaltung > Adressen unzustellbarer Sendungen]** (Campaign Classic) und **[!UICONTROL Administration > Kanäle > Quarantänen > Adressen]** (Campaign Standard) verfügbar.
+  * Wenn Sie eine Liste ungültiger Adressen haben, ist es in Ihrem Interesse, diese in die Quarantänetabelle zu importieren, bevor Sie sie zum ersten Mal senden. Die Quarantänetabelle ist über die Menüs **[!UICONTROL Administration > Kampagnenverwaltung > Unzustellbarkeitsverwaltung > Adressen unzustellbarer Sendungen]** (Campaign Classic) und **[!UICONTROL Administration > Kanäle > Quarantänen > Adressen]** (Campaign Standard) verfügbar.
 
-   * Wenn Sie die ungültigen Adressen trotzdem erneut qualifizieren möchten, ist es viel besser, dies zu tun, sobald die Reputation der Plattform etabliert ist – und zwar nach und nach, um die Verwendung schlechter Adressen im Laufe der Zeit zu &quot;verwässern&quot;.
+  * Wenn Sie die ungültigen Adressen trotzdem erneut qualifizieren möchten, ist es viel besser, dies zu tun, sobald die Reputation der Plattform etabliert ist – und zwar nach und nach, um die Verwendung schlechter Adressen im Laufe der Zeit zu &quot;verwässern&quot;.
 
 * **Begrenzen Sie die Durchsatzrate**, indem Sie die Anzahl der &quot;mtachilds&quot; einschränken. Wenden Sie sich für weitere Informationen zum Anpassen dieser technischen Einstellung an Ihren Adobe Campaign-Administrator.
 
@@ -97,6 +95,6 @@ Weitere Informationen zu den oben aufgeführten Prinzipien und deren Implementie
 
 **Adobe Campaign Standard**
 
-* [Optimieren des Versands durch Quarantänen](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=de#optimizing-your-delivery-through-quarantines)
+* [Optimieren des Versands durch Quarantänen](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html#optimizing-your-delivery-through-quarantines)
 * [Identifizieren von für die gesamte Plattform in Quarantäne befindlichen Adressen](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=de)
-* [Sendungen überwachen](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=de)
+* [Bereitstellung überwachen](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=de)

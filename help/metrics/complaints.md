@@ -1,6 +1,6 @@
 ---
 title: Beschwerden
-description: Erfahren Sie mehr über Beschwerden, die registriert werden, wenn ein Benutzer angibt, dass eine E-Mail unerwünscht ist oder unerwartet gesendet wurde.
+description: Erfahren Sie mehr über Beschwerden, die registriert werden, wenn ein Benutzender angibt, dass eine E-Mail unerwünscht oder unerwartet ist.
 topics: Deliverability
 jira: KT-7048
 thumbnail: kt7048.jpg
@@ -10,12 +10,12 @@ team: ACS
 exl-id: 0343820d-f5af-4b8a-bcab-dbb47ae7aecb
 TQID: https://experienceleague.adobe.com/W9G0ZPGeIm5KmVHu5-VuMd-Kb-4x4f7qhBPnpskxqqA
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: ea90ebee-5c84-42d9-8b21-006bdabc95a3
     internal-label: Reporting
@@ -32,16 +32,14 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 307
+source-wordcount: '307'
 ht-degree: 100%
-
 ---
-
 # Beschwerden
 
-Beschwerden werden registriert, wenn ein Benutzer angibt, dass eine E-Mail unerwünscht ist oder unerwartet gesendet wurde. Diese Aktion des Abonnenten wird in der Regel entweder über den E-Mail-Client des Abonnenten protokolliert, wenn dieser die Spam-Schaltfläche drückt, oder über das Spam-Reporting-System eines Drittanbieters.
+Beschwerden werden registriert, wenn ein Benutzender angibt, dass eine E-Mail unerwünscht oder unerwartet ist. Diese Aktion des Abonnenten wird in der Regel entweder über den E-Mail-Client des Abonnenten protokolliert, wenn dieser die Spam-Schaltfläche drückt, oder über das Spam-Reporting-System eines Drittanbieters.
 
 ## ISP-Beschwerde
 
@@ -49,7 +47,7 @@ Die meisten Tier-1- und einige Tier-2-ISPs bieten ihren Benutzern eine Spam-Repo
 
 ## Beschwerden von Drittanbietern
 
-Es gibt mehrere Anti-Spam-Gruppen, die Spam-Reporting auf einer breiteren Ebene ermöglichen. Von diesen Drittanbietern verwendete Beschwerdemetriken werden zum Kennzeichnen von E-Mail-Inhalten verwendet, um Spam-E-Mails zu identifizieren. Dieser Prozess wird auch als Fingerabdruck bezeichnet. Benutzer dieser Beschwerdemethoden von Drittanbietern haben im Allgemeinen mehr Erfahrung mit E-Mails, sodass diese Beschwerden größere Auswirkungen haben können als andere Beschwerden, wenn sie unbeantwortet bleiben.
+Es gibt mehrere Anti-Spam-Gruppen, die Spam-Reporting auf einer breiteren Ebene ermöglichen. Von diesen Drittanbietern verwendete Beschwerdemetriken werden zum Kennzeichnen von E-Mail-Inhalten verwendet, um Spam-E-Mails zu identifizieren. Dieser Prozess wird auch als Fingerabdruck bezeichnet. Benutzende dieser Beschwerdemethoden von Drittanbietern haben im Allgemeinen mehr Erfahrung mit E-Mails, sodass sie größere Auswirkungen haben können als andere Beschwerden, wenn sie unbeantwortet bleiben.
 
 >[!NOTE]
 >

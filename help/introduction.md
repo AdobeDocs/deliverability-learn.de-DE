@@ -11,12 +11,12 @@ team: ACS
 exl-id: 929e325a-514d-49e3-91cf-c8383bb9465e
 TQID: https://experienceleague.adobe.com/DJri5ynJJTd6RG2MDH4EqamoEnjT1Jg3-ilM9fZqA0M
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b0bb9048-d951-48d8-8232-45cf248a7e27
     internal-label: Forms
@@ -35,24 +35,22 @@ level_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 461
+source-wordcount: '461'
 ht-degree: 100%
-
 ---
-
 # Einführung in Best Practices zur Zustellbarkeit
 
-Die Zustellbarkeit von E-Mails, ein wichtiger Faktor für den Erfolg jedes Marketing-Programms, unterliegt ständig wechselnden Kriterien und Regeln. Die Internet-Diensteanbieter müssen ständig gegen Spammer vorgehen und sind daher gezwungen, ausgeklügelte Filtertechniken zu entwickeln, um ihre Kundinnen und Kunden zu schützen. E-Mail-Versender bekommen die Auswirkungen dieser Bemühungen zu spüren. Um in unserer digitalen Welt erfolgreich bestehen zu können, müssen sie ihre E-Mail-Strategie regelmäßig anpassen und dabei die wichtigsten Zustellbarkeits-Trends berücksichtigen, damit sie Ihre Zielgruppen optimal erreichen.
+Die Zustellbarkeit von E-Mails, ein wichtiger Faktor für den Erfolg jedes Marketing-Programms, unterliegt ständig wechselnden Kriterien und Regeln. Die Internetdienstanbieter müssen ständig gegen Spammer vorgehen und sind daher gezwungen, ausgeklügelte Filtertechniken zu entwickeln, um ihre Kundinnen und Kunden zu schützen. E-Mail-Versender bekommen die Auswirkungen dieser Bemühungen zu spüren. Um in unserer digitalen Welt erfolgreich bestehen zu können, müssen Sie Ihre E-Mail-Strategie regelmäßig anpassen und dabei die wichtigsten Zustellbarkeits-Trends berücksichtigen, damit Sie Ihre Zielgruppen optimal erreichen.
 
 Laut [!DNL Lifewire] gibt es heute über 3,8 Milliarden E-Mail-Adressen. Darüber hinaus berichten die Social-Media-Profis [!DNL Lori Lewis] und [!DNL Chad Callahan], dass jede Minute 188 Millionen E-Mails verschickt werden, was mehr als die Hälfte der Weltbevölkerung umfasst. Aber die Zeiten, in denen eine maximale Anzahl an E-Mails für minimale Konversionen gesendet wurde, sind vorbei. Tatsächlich besteht die Gefahr, dass durch die Berücksichtigung des Volumens allein Ihre aktivsten Kunden ihre E-Mails nicht erhalten. Dies kann für Sie als Absender große Auswirkungen auf den Umsatz haben. E-Mails als kostengünstigen Kanal mit unbegrenztem Potenzial zu betrachten, stellt eine Herausforderung und eine Schwachstelle dar.
 
 In unserem digitalen Zeitalter erwarten die Menschen, schnell begeistert zu werden. Sie wollen diesen „Aha“-Moment bei jedem, mit dem sie in Kontakt treten, und der Wettbewerb ist hart. Von Geräten wie Computern, Mobiltelefonen und Smart-Home-Tools sowie den unterstützten Inhalten von Instant-Messaging-, E-Mail-, Web-, Push- und Social-Media-Programmen werden Verbraucherinnen und Verbraucher unaufhörlich mit Inhalten bombardiert. Wenn eine Nachricht nicht fesselnd ist, werden sie diese wahrscheinlich löschen oder sich ganz abwenden.
 
-Geben wir ehrlich zu, dass Sie sich heute mehr denn je von Ihren Mitbewerbern abheben müssen. Das bedeutet, Ihren Kunden einzigartige, personalisierte und relevante Kundenerlebnisse zu bieten. Andernfalls riskieren Sie, einen Kunden für immer zu verlieren. Eine integrierte, dynamische Multi-Channel-Strategie, die Ihre Zielgruppe dazu motiviert, aktiv zu bleiben, ist unverzichtbar.
+Seien wir ehrlich. dass Sie sich heute mehr denn je von Ihren Mitbewerbern abheben müssen. Das bedeutet, Ihren Kunden einzigartige, personalisierte und relevante Kundenerlebnisse zu bieten. Andernfalls riskieren Sie, einen Kunden für immer zu verlieren. Eine integrierte, dynamische Multi-Channel-Strategie, die Ihre Zielgruppe dazu motiviert, aktiv zu bleiben, ist unverzichtbar.
 
-In diesem Leitfaden lernen Sie die wichtigsten Begriffe, Konzepte und Ansätze zur Zustellbarkeit kennen, damit Sie immer die Nase vorn haben. Verwenden Sie ihn, um den E-Mail-Kanal bei Ihrem Marketing-Mix im Vordergrund zu behalten, wobei Zustellbarkeit, Platzierung im Posteingang und Umsatz höchste Priorität haben.
+In diesem Leitfaden lernen Sie die wichtigsten Begriffe, Konzepte und Ansätze zur Zustellbarkeit kennen, damit Sie immer die Nase vorn haben. Verwenden Sie ihn, um den E-Mail-Kanal in Ihrem Marketing-Mix in den Vordergrund zu stellen, wobei Zustellbarkeit, Platzierung im Posteingang und Umsatz höchste Priorität haben.
 
 Dieser Best-Practice-Leitfaden zur Zustellbarkeit umfasst die folgenden Themen:
 

@@ -12,12 +12,12 @@ team: ACS
 exl-id: 5285eda9-5099-48d5-b150-ce2c376ee549
 TQID: https://experienceleague.adobe.com/0cwY27ArgkAVUOuF8aE4-qwaGpCq1dv-5S8mkdLQXhg
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -44,13 +44,11 @@ topic_v2:
     internal-label: Email marketing
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 855
+source-wordcount: '855'
 ht-degree: 100%
-
 ---
-
 # Strategie und Definition der Zustellbarkeit
 
 Das Entwerfen erfolgreicher E-Mail-Marketing-Kampagnen hängt von einem klaren Verständnis der Marketing-Ziele ab, unabhängig davon, ob es sich um Initiativen für Interessenten oder CRM-Initiativen (Customer Relationship Management) handelt. Solche Kampagnen helfen zu bestimmen, wer angesprochen werden soll, was beworben werden soll und wann eine Zustellung ideal ist.
@@ -76,9 +74,9 @@ Sie sollten wissen, ob Ihre E-Mails zugestellt werden oder im Posteingang oder i
 
 Unzählige Stunden fließen in die Planung und Produktion Ihrer E-Mail-Kampagnen. Wenn diese E-Mails abgewiesen werden oder im Spam-Ordner Ihrer Abonnenten landen, werden Ihre Kunden sie wahrscheinlich nicht lesen, Ihr Aufruf zum Handeln (CTA) wird nicht beachtet, und Sie werden Ihre Umsatzziele aufgrund verlorener Konversionen verfehlen. Einfach ausgedrückt: Sie können es sich nicht leisten, die Zustellbarkeit zu ignorieren. Sie ist von entscheidender Bedeutung für den Erfolg Ihrer E-Mail-Marketing-Aktivitäten und Ihren Gewinn.
 
-Das Befolgen der Best Practices für die Zustellbarkeit stellt sicher, dass Ihre E-Mail die bestmögliche Chance auf Öffnungen, Klicks und das ultimative Ziel – die Konversion – hat. Sie können eine erstklassige Betreffzeile schreiben und schöne Bilder und ansprechende Inhalte haben. Wenn diese E-Mail jedoch nicht zugestellt wird, hat der Kunde keine Möglichkeit zum Kauf. Alles in allem ist für den Programmerfolg bei der E-Mail-Zustellbarkeit jeder Schritt im E-Mail-Annahmeprozess von dem jeweils vorherigen Schritt abhängig.
+Das Befolgen der Best Practices für die Zustellbarkeit stellt sicher, dass Ihre E-Mail die bestmögliche Chance auf Öffnungen, Klicks und das ultimative Ziel – die Konversion – hat. Sie können eine erstklassige Betreffzeile schreiben und schöne Bilder und ansprechende Inhalte haben. Wenn diese E-Mail jedoch nicht zugestellt wird, hat der Kunde keine Möglichkeit zu konvertieren. Alles in allem ist für den Programmerfolg bei der E-Mail-Zustellbarkeit jeder Schritt im E-Mail-Annahmeprozess von dem jeweils vorherigen Schritt abhängig.
 
-### Schritt 1: E-Mail zugestellt
+### Schritt 1: Zustellung der E-Mail
 
 Wichtige Faktoren für den Versand:
 
@@ -119,8 +117,8 @@ Hier einige wichtige Faktoren für die Klickrate:
 
 * E-Mail zugestellt, im Posteingang gelandet und geöffnet
 * Starker CTA
-   * Dies ist die primäre Aktion, die Sie von Ihrer Zielgruppe erreichen möchten. Normalerweise ist dies ein Klick auf eine URL. Stellen Sie sicher, dass diese klar und für den Benutzer leicht zu finden ist.
-* Relevanz oder Wert des Inhalts
+  * Dies ist die primäre Aktion, die Sie von Ihrer Zielgruppe erreichen möchten. Normalerweise ist dies ein Klick auf eine URL. Stellen Sie sicher, dass diese klar und für den Benutzer leicht zu finden ist.
+* Relevanz oder Wert des Content
 
 ### Schritt 5: Konversion
 
@@ -133,7 +131,7 @@ Hier einige wichtige Faktoren für die Konversion:
 
 ### Mögliche Auswirkungen auf den Umsatz
 
-Konversion ist wichtig, aber was ist die Alternative? Ihre Zustellbarkeitsstrategie kann das E-Mail-Marketing-Programm stärken oder zerstören. Die folgende Tabelle zeigt den potenziellen Umsatzverlust, den eine schwache Zustellbarkeitsrichtlinie für Ihr Marketing-Programm bewirken kann. Wie gezeigt, entspricht für ein Unternehmen mit einer Konversionsrate von 2 Prozent und einem durchschnittlichen Kaufpreis von 100 US-Dollar jede Reduzierung der Posteingangsplatzierung um 10 Prozent einem Umsatzverlust von fast 20.000 US-Dollar. Denken Sie daran, dass diese Zahlen für jeden Absender spezifisch sind.
+Konversion ist wichtig, aber was ist die Alternative? Ihre Zustellbarkeitsstrategie kann das E-Mail-Marketing-Programm stärken oder zerstören. Die folgende Tabelle zeigt den potenziellen Umsatzverlust, den eine schwache Zustellbarkeitsrichtlinie für Ihr Marketing-Programm bewirken kann. Wie gezeigt, entspricht für ein Unternehmen mit einer Konversionsrate von 2 Prozent und einem durchschnittlichen Kaufpreis von 100 US-Dollar jede Reduzierung der Posteingangsplatzierung um 10 Prozent einem Umsatzverlust von fast 20.000 US-Dollar. Denken Sie daran, dass diese Zahlen für jeden Absender einzigartig sind.
 
 | Gesendet | Prozent | zugestellt | Prozent | Posteingang | Anzahl nicht im Posteingang | Konversionsrate | Anzahl der verlorenen | Durchschnittlicher | Verlorener |
 |------|-----------|-----------|----------|-------|---------------------|-----------------|-----------------|----------|-----------|

@@ -8,12 +8,12 @@ team: ACS
 exl-id: 4d52d197-d20e-450c-bfcf-e4541c474be4
 TQID: https://experienceleague.adobe.com/ZSfcx8FGb6eAHVK-PVAjd1354b55o5n3oRfWg4A5vrg
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -48,13 +48,11 @@ topic_v2:
     internal-label: Email marketing
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
-workflow-type: ht
-source-wordcount: 2119
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
+workflow-type: tm+mt
+source-wordcount: '2119'
 ht-degree: 100%
-
 ---
-
 # Domain-Namen einrichten
 
 Dieses Dokument beschreibt die betrieblichen und technischen Anforderungen für die Einrichtung und Zuweisung von Domain-Namen. Sie müssen eine Subdomain für den E-Mail-Versand und optional eine nach außen gerichtete Subdomain zum Hosten von Web-Komponenten (Landingpages, Opt-out-Seiten) für die von Ihnen verwendete Adobe-Plattform auswählen.
@@ -67,7 +65,7 @@ Dieses Dokument beschreibt die betrieblichen und technischen Anforderungen für 
 
 Mit Adobe erhalten Sie einen kontextuellen Service, mithilfe dessen Sie Ihre Digital-Marketing-Programme zur Kundenbindung optimieren können.  E-Mail ist nach wie vor der Hauptpfeiler von Digital-Marketing-Programmen. Allerdings wird es immer schwieriger, Nachrichten zu versenden, die tatsächlich im Posteingang der Empfänger landen.
 
-Das Einrichten einer Subdomain für E-Mail-Kampagnen ermöglicht es Marken, unterschiedliche Arten von Traffic (z. B. Marketing-bezogenen vs. betrieblichen) in eigene IP-Pools mit eigenen Domains zu unterteilen, wodurch der [IP-Warming-Prozess](../../help/additional-resources/increase-reputation-with-ip-warming.md) beschleunigt und die Zustellbarkeit insgesamt verbessert werden kann. Wenn Sie eine einzige Domain für alle Aufgaben verwenden und diese gesperrt oder zur Blockierungsliste hinzugefügt wird, könnte dies Auswirkungen auf die Zustellung Ihrer betrieblichen E-Mails haben. Probleme mit der Reputation oder die Blockierung einer Domain, die nur für Ihre E-Mail-Marketing-Kommunikation verwendet sind, beeinträchtigen hingegen ausschließlich diesen E-Mail-Verkehr.  Wenn Sie Ihre Haupt-Domain als Absenderadresse für mehrere E-Mail-Arten verwenden, kann dies auch die E-Mail-Authentifizierung behindern und dazu führen, dass Ihre Nachrichten blockiert oder in den Spam-Ordner verschoben werden.
+Das Einrichten einer Subdomain für E-Mail-Kampagnen ermöglicht es Marken, unterschiedliche Arten von Traffic (z. B. Marketing-bezogenen vs. betrieblichen) in eigene IP-Pools mit eigenen Domains zu unterteilen, wodurch der [IP-Warming-Prozess](../../help/additional-resources/increase-reputation-with-ip-warming.md) beschleunigt und die Zustellbarkeit insgesamt verbessert werden kann. Wenn Sie eine einzige Domain für alle Aufgaben verwenden und diese gesperrt oder zur Blockierungsliste hinzugefügt wird, könnte dies Auswirkungen auf die Zustellung Ihrer betrieblichen E-Mails haben. Probleme mit der Reputation oder die Blockierung einer Domain, die nur für Ihre E-Mail-Marketing-Kommunikation verwendet wird, beeinträchtigen hingegen ausschließlich diesen E-Mail-Verkehr.  Wenn Sie Ihre Haupt-Domain als Absenderadresse für mehrere E-Mail-Arten verwenden, kann dies auch die E-Mail-Authentifizierung behindern und dazu führen, dass Ihre Nachrichten blockiert oder in den Spam-Ordner verschoben werden.
 
 ### Delegierung
 
@@ -75,18 +73,18 @@ Der Eigentümer eines Domain-Namens (technisch: einer DNS-Zone) kann an eine and
 
 In diesem Fall hätten die DNS-Server von Adobe Campaign die volle Berechtigung nur für diese Zone, nicht aber für die Domain auf der obersten Ebene. Die DNS-Server von Adobe Campaign liefern dann Antworten auf Anfragen zu Domain-Namen in dieser Zone, z. B. „t.marketing.example.com“, aber nicht zu „www.example.com“.
 
-Durch das Zuweisen einer Subdomain an Adobe Campaign kann Adobe sicherstellen, dass Kunden die DNS-Infrastruktur bereitgestellt wird, die zur Erfüllung der branchenüblichen Anforderungen an Domains zum E-Mail-Marketing-Versand erforderlich ist. Gleichzeitig verwaltet und kontrolliert Adobe auch das DNS für die unternehmensinternen E-Mail-Domains.  Das Zuweisen von Subdomains ermöglicht Folgendes:
+Durch die Delegierung einer Subdomain zur Verwendung mit Adobe Campaign können sich Kunden darauf verlassen, dass Adobe die DNS-Infrastruktur verwaltet, die erforderlich ist, um die branchenüblichen Anforderungen an die Zustellbarkeit ihrer Versanddomains für das E-Mail-Marketing zu erfüllen, während sie gleichzeitig das DNS für ihre internen E-Mail-Domains weiterhin selbst verwalten und kontrollieren.  Das Zuweisen von Subdomains ermöglicht Folgendes:
 
 Kundinnen und Kunden können ihr Marken-Image pflegen, indem sie einen DNS-Alias mit ihren Domain-Namen verwenden.
 Adobe kann autonom alle technischen Best Practices implementieren, um die Zustellbarkeit beim E-Mail-Versand zu optimieren.
 
 ## Optionen zum Einrichten der DNS
 
-Um einen Cloud-basierten Managed Service anbieten zu können, empfiehlt Adobe seinen Kunden dringend, bei der Bereitstellung von Adobe Campaign eine Subdomain zuzuweisen.  Adobe bietet seinen Kunden jedoch auch eine alternative Option zur DNS-Konfiguration: CNAME-Setup.
+Um einen Cloud-basierten Managed Service anbieten zu können, empfiehlt Adobe seinen Kundinnen und Kunden dringend, bei der Bereitstellung von Adobe Campaign die Delegierung einer Subdomain zu verwenden.  Adobe bietet seinen Kunden jedoch auch eine alternative Option zur DNS-Konfiguration: CNAME-Setup.
 
 | Option | Beschreibung | Zuständigkeiten von Adobe | Zuständigkeiten des Kunden |
 |--- |------- |--- |--- |
-| Zuweisen einer Subdomain an Adobe Campaign | Der Kunde delegiert eine Subdomain (email.example.com) an Adobe. In diesem Szenario kann Adobe eine Kampagne als Managed Service bereitstellen, indem alle Aspekte des DNS, die für den Versand, das Rendern und das Tracking von E-Mail-Kampagnen erforderlich sind, kontrolliert und verwaltet werden. | Vollständige Verwaltung der Subdomain und aller für Adobe Campaign erforderlichen DNS-Einträge. | Ordnungsgemäße Zuweisung der Subdomain an Adobe |
+| Delegierung einer Subdomain an Adobe Campaign | Der Kunde delegiert eine Subdomain (email.example.com) an Adobe. In diesem Szenario kann Adobe eine Kampagne als Managed Service bereitstellen, indem alle Aspekte des DNS, die für den Versand, das Rendern und das Tracking von E-Mail-Kampagnen erforderlich sind, kontrolliert und verwaltet werden. | Vollständige Verwaltung der Subdomain und aller für Adobe Campaign erforderlichen DNS-Einträge. | Ordnungsgemäße Delegierung der Subdomain an Adobe |
 | Verwenden von CNAMEs | Der Kunde erstellt eine Subdomain und verwendet CNAMEs, um auf Adobe-spezifische Einträge zu verweisen.  Mit dieser Konfiguration sind Adobe und der Kunde gleichermaßen für die Wartung des DNS verantwortlich. | Verwalten der für Adobe Campaign erforderlichen DNS-Einträge. | Erstellen und Steuern der Subdomain und Erstellen/Verwalten der für Adobe Campaign erforderlichen CNAME-Einträge. |
 
 ## Erforderliche DNS-Einträge
@@ -96,7 +94,7 @@ Um einen Cloud-basierten Managed Service anbieten zu können, empfiehlt Adobe se
 | MX | E-Mail-Server für eingehende Nachrichten angeben | <i>email.example.com</i></br><i>10 inbound.email.example.com</i> |
 | SPF (TXT) | Sender Policy Framework | <i>email.example.com</i></br>&quot;v=spf1 redirect=__spf.campaign.adobe.com&quot; |
 | DKIM (TXT) | DomainKeys Identified Mail (mit DomainKeys identifizierte E-Mail) | <i>client._domainkey.email.example.com</i></br>&quot;v=DKIM1; k=rsa;&quot; &quot;DKIMPUBLICKEY HERE&quot; |
-| Einträge auf Hosts (A) | Mirrorseiten, Bild-Hosting und Tracking-Links, alle sendenden Domains | m.email.example.com IN A 123.111.100.99</br>t.email.example.com IN A 123.111.100.98</br>email.example.com IN A 123.111.100.97 |
+| Host-Einträge (A) | Mirrorseiten, Bild-Hosting und Tracking-Links, alle sendenden Domains | m.email.example.com IN A 123.111.100.99</br>t.email.example.com IN A 123.111.100.98</br>email.example.com IN A 123.111.100.97 |
 | Umgekehrtes DNS (PTR) | Ordnet die IP-Adressen des Kunden einem Host-Namen unter dem Markennamen des Kunden zu | 18.101.100.192.in-addr.arpa-Domain-Namen-Pointer r18.email.example.com |
 | CNAME | Stellt einen Alias für einen anderen Domain-Namen bereit | t1.email.example.com ist ein Alias für t1.email.example.campaign.adobe.com |
 
@@ -169,7 +167,7 @@ Die Subdomains, die für die Adobe Campaign-Plattform verwendet werden sollen, m
 
 ## Tracking, Mirrorseiten, Ressourcen
 
-Sobald die Subdomains für den E-Mail-Versand Adobe Campaign ordnungsgemäß delegiert wurden, erstellt das Adobe TechOps-Team zwei oder mehr untergeordneter Domains, um Tracking und Mirrorseiten unabhängig zu verwalten.
+Sobald die Subdomains für den E-Mail-Versand ordnungsgemäß an Adobe Campaign delegiert wurden, erstellt das Adobe TechOps-Team zwei oder mehr untergeordnete Domains, um Tracking und Mirror-Seiten unabhängig zu verwalten.
 
 | Typ | Domain |
 |--- |--- |
@@ -203,7 +201,8 @@ Die Firewalls müssen außerdem so konfiguriert werden, dass sie den Zugriff auf
 
 **Empfehlungen zu Best Practices:**
 
-Die Subdomain zum Hosten der Web-Komponenten wird für Kunden sichtbar sein. Achten Sie daher darauf, dass die Subdomain gut gebrandet und einfach zu merken ist, da sie möglicherweise manuell eingegeben werden muss, z. B.: https://web.customer.com.Wenn Formulare auf sicheren Seiten (HTTPS) gehostet werden sollen, ist eine zusätzliche technische Konfiguration erforderlich, die unten beschrieben wird.
+Die Subdomain zum Hosten der Web-Komponenten wird für Kunden sichtbar sein. Achten Sie daher darauf, dass die Subdomain gut gebrandet und einfach zu merken ist, da sie möglicherweise manuell eingegeben werden muss, z. B.: https://web.customer.com.
+Wenn Formulare auf sicheren Seiten (HTTPS) gehostet werden sollen, ist eine zusätzliche technische Konfiguration erforderlich, die unten beschrieben wird.
 
 | Delegierte Subdomain | DNS-Anweisungen |
 |--- |--- |
@@ -215,9 +214,10 @@ Im Anschluss an diese Delegationen stellt die von Adobe eingerichtete Infrastruk
 
 * Erstellen von postmaster@- und abuse@-Posteingängen
 * Einrichten von Feedback-Schleifen für die delegierte Domain
-* Auf Wunsch konfiguriert Adobe auch wie angegeben einen DMARC-Eintrag. Ihr Zustellbarkeitsberater kann Sie bei der Ausarbeitung einer langfristigen DMARC-Richtlinie und eines Plans für Ihre Versand-Domains unterstützen.Von Adobe festgelegte Parameter sind ab dem Zeitpunkt gültig, an dem die Zuweisung abgeschlossen und anschließend von Adobe überprüft wurde, und bleiben funktionsfähig, bis der Service gekündigt wird.  Alle Adobe Campaign Cloud-Angebote beinhalten standardmäßig die Zuweisung von Domain-Namen.
+* Auf Wunsch konfiguriert Adobe auch wie angegeben einen DMARC-Eintrag. Ihr Zustellbarkeitsberater kann Sie bei der Ausarbeitung einer langfristigen DMARC-Richtlinie und eines Plans für Ihre Versand-Domains unterstützen.
+Von Adobe festgelegte Parameter sind ab dem Zeitpunkt gültig, an dem die Zuweisung abgeschlossen und anschließend von Adobe überprüft wurde, und bleiben funktionsfähig, bis der Service gekündigt wird.  Alle Adobe Campaign Cloud-Angebote beinhalten standardmäßig die Delegierung von Domain-Namen.
 
-## Abrechnungs- und Implemetierungsbedingungen
+## Abrechnungs- und Implementierungsbedingungen
 
 * Je nach ursprünglichem Vertrag und der Art des gewählten Pakets können über diese anfängliche Zuweisung hinaus weitere Zuweisungen zusätzlich zu den standardmäßig eingeschlossenen enthalten sein.
 * Zusätzliche Zuweisungen, die über diese enthaltenen Zuweisungen hinausgehen, werden in Rechnung gestellt.
@@ -227,21 +227,21 @@ Diese Zuweisungen werden unter der Voraussetzung akzeptiert, dass der KUNDE die 
 
 ## Beenden der Services
 
-Der KUNDE kann jederzeit schriftlich verlangen, die Zuweisungs-Services nicht mehr in Anspruch zu nehmen und die notwendigen DNS-Konfigurationen selbst vorzunehmen.
+Die KUNDIN bzw. der KUNDE kann jederzeit schriftlich verlangen, die Services für die Delegierung nicht mehr in Anspruch zu nehmen und die notwendigen DNS-Konfigurationen selbst vorzunehmen.
 
-In diesem Fall wird Adobe dem KUNDEN eine Schätzung über die Anzahl der Service-Tage zukommen lassen, die erforderlich sind, um wieder in den Modus ohne Domain-Zuweisung zurückzukehren.
+In diesem Fall wird Adobe der KUNDIN bzw. dem KUNDEN eine Schätzung über die Anzahl der Service-Tage zukommen lassen, die erforderlich sind, um wieder in den Modus ohne Domain-Delegierung zurückzukehren.
 
 Adobe ist von jeglicher Haftung für die Umsetzung der vorgenannten Zustellbarkeitsrate befreit, wenn der Kunde die vorgenannten Verpflichtungen nicht einhält.
 
 Die Beendigung des Marketing Cloud-Services führt automatisch zum Ende der Domain-Zuweisung und der DNS-Wartung für diese Domains durch Adobe.
 
-## Subdomains mithilfe des Control Panels überwachen
+## Überwachen von Subdomains mithilfe des Control Panels
 
 Sobald Subdomains für Ihre Instanz konfiguriert sind, können Sie sie über das Control Panel überwachen.
 
 Damit können Sie sich alle Subdomains anzeigen lassen, die Sie an Adobe Campaign delegiert haben, und die Verlängerung ihrer SSL-Zertifikate anfordern.
 
-Weiterführende Informationen finden Sie im [entsprechenden Handbuch](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/monitoring-subdomains.html?lang=de#subdomains-and-certificates).
+Weiterführende Informationen finden Sie in der [entsprechenden Dokumentation](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/monitoring-subdomains.html?lang=de#subdomains-and-certificates).
 
 >[!NOTE]
 >
