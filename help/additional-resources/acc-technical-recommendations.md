@@ -8,12 +8,12 @@ team: ACS
 exl-id: 39ed3773-18bf-4653-93b6-ffc64546406b
 TQID: https://experienceleague.adobe.com/Y58eIzSpKUV-B-MiQ-6KNkk31tg1M6Bg27ZqGv-DESc
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -63,13 +63,11 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 2232
+source-wordcount: '2232'
 ht-degree: 29%
-
 ---
-
 # Campaign Classic – Technische Empfehlungen {#technical-recommendations}
 
 Nachfolgend sind verschiedene Verfahren, Konfigurationen und Tools aufgeführt, mit denen Sie Ihre Zustellbarkeitsrate bei Verwendung von Adobe Campaign Classic verbessern können.
@@ -78,7 +76,7 @@ Nachfolgend sind verschiedene Verfahren, Konfigurationen und Tools aufgeführt, 
 
 ### Reverse DNS {#reverse-dns}
 
-: Adobe Campaign prüft, ob für eine IP-Adresse ein Reverse-DNS angegeben ist und ob dieses wirklich auf die IP-Adresse zurückverweist.
+Adobe Campaign prüft, ob für eine IP-Adresse ein Reverse-DNS angegeben ist und ob dieses wirklich auf die IP-Adresse zurückverweist.
 
 Ein wichtiger Punkt bei der Netzwerkkonfiguration besteht darin, sicherzustellen, dass für jede der IP-Adressen für ausgehende Nachrichten ein korrektes Reverse-DNS definiert ist. Dies bedeutet, dass es für eine bestimmte IP-Adresse einen Reverse-DNS-Eintrag (PTR-Eintrag) mit einem passenden DNS (A-Eintrag) gibt, der sich zur ursprünglichen IP-Adresse zurückschleift.
 
@@ -178,11 +176,11 @@ nlserver stop inMail@instance,
 nlserver inMail -instance:instance -verbose.
 ```
 
-Sollten Sie gezwungen sein, eine einzige Feedback-Loop-Adresse für mehrere Instanzen zu verwenden, müssen Sie:
+Sollten Sie gezwungen sein, eine einzige Feedback-Schleifen-Adresse für mehrere Instanzen zu verwenden, müssen Sie:
 
 * die empfangenen Nachrichten auf so vielen Postfächern replizieren wie Instanzen vorhanden sind,
 * dafür sorgen, dass jedes Postfach von einer einzigen Instanz abgerufen wird,
-* Konfigurieren Sie die Instanzen so, dass sie nur die Nachrichten verarbeiten, die sie betreffen: Die Instanzinformationen sind im Nachrichten-ID-Header der von Adobe Campaign gesendeten Nachrichten enthalten und befinden sich daher auch in den Feedback Loop-Nachrichten. Geben Sie einfach den Parameter **checkInstanceName** in der Konfigurationsdatei der Instanz an (standardmäßig wird die Instanz nicht überprüft, was dazu führen kann, dass bestimmte Adressen falsch unter Quarantäne gestellt werden):
+* Konfigurieren Sie die Instanzen so, dass sie nur die Nachrichten verarbeiten, die sie betreffen: Die Instanzinformationen sind im Nachrichten-ID-Header der von Adobe Campaign gesendeten Nachrichten enthalten und befinden sich daher auch in den Nachrichten der Feedback-Schleifen. Geben Sie einfach den Parameter **checkInstanceName** in der Konfigurationsdatei der Instanz an (standardmäßig wird die Instanz nicht überprüft, was dazu führen kann, dass bestimmte Adressen falsch unter Quarantäne gestellt werden):
 
   ```
   <serverConf>
@@ -190,7 +188,7 @@ Sollten Sie gezwungen sein, eine einzige Feedback-Loop-Adresse für mehrere Inst
   </serverConf>
   ```
 
-Der Zustellbarkeitsdienst in Adobe Campaign sorgt für die Verwaltung Ihrer Anmeldung für Feedback-Loop-Dienste für die folgenden ISPs: AOL, BlueTie, Comcast, Cox, EarthLink, FastMail, Gmail, Hotmail, HostedEmail, Libero, Mail.ru, MailTrust, OpenSRS, QQ, RoadRunner, Synacor, Telenor, Terra, UnitedOnline, USA, XS4ALL, Yahoo, Yandex, Zoho.
+Der Zustellbarkeitsdienst in Adobe Campaign sorgt für die Verwaltung Ihrer Anmeldung für Feedback-Schleifen-Dienste für die folgenden ISPs: AOL, BlueTie, Comcast, Cox, EarthLink, FastMail, Gmail, Hotmail, HostedEmail, Libero, Mail.ru, MailTrust, OpenSRS, QQ, RoadRunner, Synacor, Telenor, Terra, UnitedOnline, USA, XS4ALL, Yahoo, Yandex, Zoho.
 
 ## List-Unsubscribe {#list-unsubscribe}
 
@@ -319,7 +317,7 @@ Gehen Sie wie folgt vor, um die Abmeldung bei einer Klickliste mithilfe einer Ty
    * **[!UICONTROL Phase]**: **[!UICONTROL Zu Beginn der Zielgruppenbestimmung]**
    * **[!UICONTROL channel]**: **[!UICONTROL email]**
    * **[!UICONTROL Level]**: Ihre Wahl
-   * **[!UICONTROL aktiv]**
+   * **[!UICONTROL Aktiv]**
 
 
    ![Bild](../assets/CreatingTypologyRules2.png)

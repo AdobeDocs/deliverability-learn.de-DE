@@ -8,12 +8,12 @@ team: ACS
 exl-id: 8a78abd3-afba-49a7-a2ae-8b2c75326749
 TQID: https://experienceleague.adobe.com/zM1boPuxPGJbjlSk1ncR7vTvrhe529sv-OCZwNTCHRE
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b3b8a63f-51fc-40f6-a7d2-a31c5d49fb45
     internal-label: Configuration
@@ -34,14 +34,12 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 2374
+source-wordcount: '2377'
 ht-degree: 5%
-
 ---
-
-# SSL-Zertifikatanforderungsvorgang
+# Prozess zur Anforderung eines SSL-Zertifikats
 
 Nachdem Sie eine Domain zum Senden von E-Mails an Adobe delegiert haben (siehe [Domain-Name einrichten](/help/additional-resources/ac-domain-name-setup.md)), erstellt und verwendet Adobe bestimmte Subdomains für bestimmte Funktionen.
 
@@ -164,10 +162,10 @@ Alternativ können Sie den Befehl *OpenSSL* lokal auf einem Linux-Computer verwe
 Sobald die CSR-Datei bereitgestellt wurde, müssen Sie mithilfe der CSR-Datei ein SSL-Zertifikat für die entsprechenden Domains erwerben und generieren.
 
 * Das SSL-Zertifikat:
-   * muss im Apache PEM-Format vorliegen;
-   * sollte nicht länger als 2048 Bit sein;
-   * muss von einer gültigen Zertifizierungsstelle (Certification Authority) unterzeichnet sein;
-   * muss alle SANs (Subject Alternative Names) enthalten, die in der CSR-Datei erwähnt werden.
+  * muss im Apache PEM-Format vorliegen;
+  * sollte nicht länger als 2048 Bit sein;
+  * muss von einer gültigen Zertifizierungsstelle (Certification Authority) unterzeichnet sein;
+  * muss alle SANs (Subject Alternative Names) enthalten, die in der CSR-Datei erwähnt werden.
 * Wenn mindestens ein Zwischenzertifikat vorhanden ist, müssen Sie das Stammzertifikat und alle Zwischenzertifikate für Adobe bereitstellen.
 * Sie können einen beliebigen Gültigkeitszeitraum für das Zertifikat festlegen, aber Adobe empfiehlt, ihn lange genug auszuwählen (z. B. zwei Jahre).
 

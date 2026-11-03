@@ -8,12 +8,12 @@ team: ACS
 exl-id: b553a13e-2055-4abc-b784-fd52792380d0
 TQID: https://experienceleague.adobe.com/07BzF8Y6CjP6kyDToHiOUhhW8aE0joGemWI6M7r8BZE
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b0bb9048-d951-48d8-8232-45cf248a7e27
     internal-label: Forms
@@ -40,13 +40,11 @@ topic_v2:
     internal-label: Data quality
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 1596
+source-wordcount: '1596'
 ht-degree: 100%
-
 ---
-
 # E-Mail-Reputation mit IP-Warming verbessern
 
 <!--
@@ -61,7 +59,7 @@ In the Adobe Deliverability Consulting and Deliverability Operations teams, we h
 
 Adobe verlangt von seinen Kunden, dass sie Adobe ihre Konfiguration übermitteln, um dem Adobe Zustellbarkeitsteam zu ermöglichen, ihr individuelles Programm zu verstehen. Die von uns gestellten Fragen dienen dazu, dem Adobe Zustellbarkeitsteam Einblicke in Ihre Versandreputation und Ihr E-Mail-Volumen zu gewähren. Ohne ein konkretes Verständnis Ihres Geschäftsmodells, Ihrer E-Mail-Marketing-Ziele und Ihrer Reputationsmetriken können wir die Strategie nicht anpassen und es besteht die Gefahr von Zustellbarkeitsproblemen.
 
-Zu Beginn werden Ihnen eigene IP-Adressen (Internet Protocol) zugewiesen. Im Zusammenhang mit dem E-Mail-Versand ist eine IP-Adresse die Route, über die Ihre E-Mail-Nachrichten an Kundschaft gesendet werden. IP-Adressen und Domains werden verwendet, um Absender in einem Netzwerk gegenüber den empfangenden Internet-Dienstleistern (ISP – Internet Service Provider) zu identifizieren. Adobe weist die entsprechende Anzahl dedizierter IP-Adressen für den E-Mail-Versand auf der Basis Ihres Versandvolumens, Ihrer E-Mail-Programme, Ihrer Datensegmentierungsverfahren und Ihres Vertrags zu.
+Zu Beginn werden Ihnen eigene IP-Adressen (Internet Protocol) zugewiesen. Im Zusammenhang mit dem E-Mail-Versand ist eine IP-Adresse die Route, über die Ihre E-Mail-Nachrichten an Ihre Kundschaft zugestellt werden. IP-Adressen und Domains werden verwendet, um Absender in einem Netzwerk gegenüber den empfangenden Internet-Dienstleistern (ISP – Internet Service Provider) zu identifizieren. Adobe weist die entsprechende Anzahl dedizierter IP-Adressen für den E-Mail-Versand auf der Basis Ihres Versandvolumens, Ihrer E-Mail-Programme, Ihrer Datensegmentierungsverfahren und Ihres Vertrags zu.
 
 **Verwandte Themen:**
 
@@ -69,13 +67,13 @@ Zu Beginn werden Ihnen eigene IP-Adressen (Internet Protocol) zugewiesen. Im Zus
 * [IP-Strategie](../../help/transition-process/infrastructure.md#ip-strategy)
 * [ISP-spezifische Überlegungen beim IP-Warming](../../help/transition-process/isp-specific-considerations-during-ip-warming.md)
 
-## Welchen Zweck hat IP-Warming? {#why-ip-warming}
+## Zweck von IP-Warming {#why-ip-warming}
 
 ISPs oder Mailbox-Anbieter (MBP – Mailbox-Provider) ergreifen Vorsichtsmaßnahmen, wenn sie eine unbekannte IP-Adresse und sendende Domain erkennen. ISPs/MBPs prüfen die IP-Adresse und die sendende Domain sehr genau, um festzustellen, ob es sich bei den von dieser IP-Adresse und Domain gesendeten E-Mails um Spam handelt. Dies ist ein Standardverfahren, das bei jeder neuen sendenden IP-Adresse unabhängig vom Absendertyp zur Anwendung kommt.
 
-ISPs untersuchen sorgfältig das Versandvolumen, die Versandhäufigkeit, Beschwerden und Bounce-Raten, die von diesen E-Mail-Sendungen verursacht werden. Diese Werte werden alle genau geprüft, weil sie Indikatoren für die Reputation des Absenders sind – egal ob sie gut oder schlecht ist.
+ISPs untersuchen sorgfältig das Versandvolumen, die Versandhäufigkeit, Beschwerden und Bounce-Raten, die aus diesen Mailings resultieren. Diese Werte werden alle genau geprüft, weil sie Indikatoren für die Reputation des Absenders sind – egal, ob diese gut oder schlecht ist.
 
-Natürlich benötigt dieser Untersuchungsprozess dieser Datenpunkte Zeit und kann nicht in ein oder zwei Tagen durchgeführt werden. Reputation wird im Laufe der Zeit aufgebaut. Dieser Vorgang ist damit vergleichbar, einen Fremden in Ihr Haus zu lassen. Hätten Sie Bedenken, wenn jemand, den Sie nicht kennen, Ihr Haus betritt?
+Natürlich benötigt dieser Prozess der Untersuchung dieser Datenpunkte Zeit und kann nicht in ein oder zwei Tagen durchgeführt werden. Reputation wird im Laufe der Zeit aufgebaut. Dieser Vorgang ist damit vergleichbar, einen Fremden in Ihr Haus zu lassen. Hätten Sie Bedenken, wenn jemand, den Sie nicht kennen, Ihr Haus betritt?
 
 Sehr wahrscheinlich lautet die Antwort „ja“. Sie würden diese Person und ihre Beweggründe genauer betrachten wollen. Könnte sie Schaden anrichten? Stellt sie eine Bedrohung dar? ISPs tun dasselbe, um ihr Netzwerk vor bösartigem oder unerwünschtem Traffic zu schützen. Positive Reputationsmetriken verhelfen Ihnen zu einem erfolgreichen IP-Warming-Prozess. Deshalb betonen wir, wie wichtig es ist, mit dem Versenden kleiner E-Mail-Volumina und dem Versand an Ihre aktivste Kundschaft zu beginnen. Weitere Informationen hierzu finden Sie unter [Targeting-Kriterien beim Senden von neuem Traffic](/help/transition-process/targeting-criteria.md).
 
@@ -83,7 +81,7 @@ Das Versenden großer Mengen von E-Mails von einer oder mehreren brandneuen IP-A
 
 ![](../../help/assets/ip-warming-volume-trend.png)
 
-## Erlaubnis zum Senden einer E-Mail (explizites Opt-In)
+## Einwilligung zum E-Mail-Versand (explizites Opt-In)
 
 Dies ist die wichtigste Komponente beim Verwalten und Vergrößern einer E-Mail-Abonnentenliste. Da Anti-Spam-Gesetze immer strikter werden und auf internationaler Ebene zunehmen, sollten Marketing-Fachleute darauf achten, dass sie die ausdrückliche Zustimmung jeder Abonnentin und jedes Abonnenten in der Liste erhalten haben. Das heißt, jeder Abonnent hat aktiv zugestimmt, E-Mails von Ihrer Marke zu erhalten. Dies unterscheidet sich von der impliziten Zustimmung, bei der eine Person in eine E-Mail-Liste aufgenommen wird, nachdem sie eine Aktion durchgeführt hat, die nicht die explizite Anmeldung für ein E-Mail-Programm war.
 
@@ -104,13 +102,13 @@ ISPs verlangen spezifische technische Konfigurationen, die mit ihren Richtlinien
 
 Die Authentifizierung ermöglicht es den ISPs festzustellen, ob ein Unternehmen, das von einer Domain oder IP-Adresse sendet, das Recht dazu hat. Dies dient im Wesentlichen zum Nachweis Ihrer Identität. Es soll sichergestellt werden, dass Sie nicht vorgeben, jemand anderes zu sein, und dass jemand anderes nicht vorgibt, Sie zu sein.
 
-Bei Adobe werden SPF und DKIM standardmäßig konfiguriert und DMARC wird auf Anfrage konfiguriert. ISPs verwenden SPF und DKIM als die primären Formen der Authentifizierung. Viele ISPs beziehen auch DMARC (Domain-based Message Authentication, Reporting &amp; Conformance – Domain-basierte Nachrichtenauthentifizierung, Reporting und Konformität) in ihre Filterentscheidungen mit ein. Nicht authentifizierte E-Mails werden nicht unbedingt blockiert, durchlaufen jedoch eine zusätzliche Filterung.
+Bei Adobe werden SPF und DKIM standardmäßig konfiguriert und DMARC wird auf Anfrage konfiguriert. ISPs verwenden SPF und DKIM als die primären Formen der Authentifizierung. Viele ISPs beziehen auch DMARC (Domain-based Message Authentication, Reporting &amp; Conformance) in ihre Filterentscheidungen mit ein. Nicht authentifizierte E-Mails werden nicht unbedingt blockiert, durchlaufen jedoch eine zusätzliche Filterung.
 
 ## IP-Warming: Was Sie erwarten können
 
 ### Gedrosselte oder blockierte E-Mails
 
-Spammer verwenden ständig neue IP-Adressen. Sie verbrauchen einen Pool von IP-Adressen, bis sie blockiert werden, und wiederholen den Vorgang mit einem anderen Pool von IP-Adressen. Daher behandeln ISPs den Traffic, der von neuen IP-Adressen gesendet wird, mit Vorsicht. Sie blockieren IP-Adressen, die große Mengen an E-Mails versenden, weil sie vermuten, dass es sich dabei um bösartige Aktivitäten von Spammern handelt.
+Spammer verwenden ständig neue IP-Adressen. Sie verbrauchen einen Pool von IP-Adressen, bis sie blockiert werden, und wiederholen den Vorgang mit einem anderen Pool von IP-Adressen. Daher behandeln ISPs den Traffic, der von neuen IP-Adressen gesendet wird, mit Vorsicht. Sie blockieren den Versand großer Mengen an E-Mails von IP-Adressen, weil sie vermuten, dass es sich dabei um bösartige Aktivitäten von Spammern handelt.
 
 Daher ist es nicht ungewöhnlich, dass Nachrichten verzögert oder gedrosselt werden, wenn Sie beginnen, Nachrichten über eine neue IP-Adresse zu senden. Nach einigen weiteren Zustellversuchen wird die Nachricht in der Regel akzeptiert und zugestellt.
 
@@ -122,7 +120,7 @@ Denken Sie daran, dass Konsistenz hier der entscheidende Faktor ist. Unregelmä�
 
 ### Beschwerden
 
-[Beschwerden](/help/metrics/complaints.md) treten auf, wenn ein Abonnent eine E-Mail über sein E-Mail-Programm als Spam kennzeichnet. Als Folge wird der ISP von der Beschwerde benachrichtigt. Wenn mehrere dieser Beschwerden beim ISP eingehen, wird dieser Maßnahmen ergreifen, um seine Kunden zu schützen. Möglicherweise wird er viele E-Mails blockieren, damit sie nicht zu den Abonnenten gelangen, oder einen Teil der E-Mails in den Bulk-Ordner und nicht in die Posteingänge der Abonnenten leiten. Wenn Ihr Versandproblem durch Beschwerden verursacht wird, ist es wichtig herauszufinden, warum sich Empfängerinnen und Empfänger beschweren.
+[Beschwerden](/help/metrics/complaints.md) treten auf, wenn ein Abonnent eine E-Mail über sein E-Mail-Programm als Spam kennzeichnet. Als Folge wird der ISP über die Beschwerdeaktivität benachrichtigt. Wenn mehrere dieser Beschwerden beim ISP eingehen, wird dieser Maßnahmen ergreifen, um seine Kunden zu schützen. Möglicherweise wird er viele E-Mails blockieren, damit sie nicht zu den Abonnenten gelangen, oder einen Teil der E-Mails in den Bulk-Ordner und nicht in die Posteingänge der Abonnenten leiten. Wenn Ihr Versandproblem durch Beschwerden verursacht wird, ist es wichtig herauszufinden, warum sich Empfängerinnen und Empfänger beschweren.
 
 Abonnenten beschweren sich aus verschiedenen Gründen. Manchmal möchten Abonnentinnen und Abonnenten keine weiteren E-Mails von Ihnen erhalten, weil sie möglicherweise das Gefühl haben, zu viele Nachrichten zum gleichen Thema zu bekommen, weil sie die Nachricht nicht erwartet haben oder weil sie sich nicht daran erinnern können, sich für den Erhalt Ihrer E-Mails angemeldet zu haben.
 
@@ -130,17 +128,17 @@ Abonnenten beschweren sich aus verschiedenen Gründen. Manchmal möchten Abonnen
 
 Hardbounces treten auf, wenn Sie bei einem ISP Nachrichten an eine nicht zustellbare Adresse senden. Eine Adresse kann aus vielen Gründen unzustellbar sein, z. B. durch einen Tippfehler bei der Eingabe der Adresse oder durch das Versenden von E-Mails an eine Adresse, die früher aktiv war, aber nach einer gewissen Zeit der Inaktivität beendet wurde.
 
-Wenn Sie eine hohe Anzahl von Hardbounces verzeichnen, sollten Sie die Ursache untersuchen. Überprüfen Sie, wie die Adressen erfasst wurden, und vergewissern Sie sich, dass die Erlaubnis erteilt wurde. Manchmal schließen Personen ihr E-Mail-Konto und benachrichtigen nicht diejenigen, die diese Adresse in ihrer Marketing-Liste haben.
+Wenn Sie eine hohe Anzahl von Hardbounces verzeichnen, sollten Sie die Ursache untersuchen. Überprüfen Sie, wie die Adressen erfasst wurden, und vergewissern Sie sich, dass die Zustimmung erteilt wurde. Manchmal schließen Personen ihr E-Mail-Konto und benachrichtigen nicht diejenigen, die diese Adresse in ihrer Marketing-Liste haben.
 
 ### Interaktion
 
 ISPs achten auf ein gleichmäßiges Volumen und eine gute Datenqualität. In den nächsten vier bis acht Wochen werden Sie den Traffic langsam und stetig steigern. Anlaufphasen können mehr oder weniger Zeit beanspruchen. Dies ist abhängig von Ihrem Volumen und Ihren Zielen, aber typischerweise dauert dieser Prozess mindestens acht Wochen.
 
-Der E-Mail-Traffic sollte sich langsam und stetig steigern und jede Woche zunehmen, bis die gesamte Liste versendet wurde. Zusätzlich erfolgt der Versand an jedes Empfängersegment nach einem bestimmten Zeitplan. Beginnen Sie mit den zuletzt hinzugefügten Abonnenten. Das letzte Segment sollte das mit den am wenigsten aktiven Abonnenten sein. Bitte beachten Sie auch, dass bestimmte ISPs je nach der Art und Weise, wie sie neuen Traffic handhaben, eine spezielle Vorgangsweise erfordern können.
+Der E-Mail-Traffic sollte langsam und stetig ausgespielt werden und jede Woche zunehmen, bis die gesamte Liste versendet wurde. Zusätzlich erfolgt der Versand an jedes Empfängersegment nach einem bestimmten Zeitplan. Beginnen Sie mit den zuletzt hinzugefügten Abonnenten und enden Sie mit den am wenigsten aktiven Abonnenten. Bitte beachten Sie auch, dass bestimmte ISPs je nach der Art und Weise, wie sie neuen Traffic handhaben, eine spezielle Vorgangsweise erfordern können.
 
 Weitere Informationen über [Interaktionen](/help/engagement.md).
 
-## Den Kurs beibehalten
+## Beibehaltung des Kurses
 
 Sie könnten versucht sein, den Prozess des IP-Warmings zu überstürzen, indem Sie mehr als das empfohlene Volumen versenden, sich nicht die Zeit nehmen, Ihre aktivsten Abonnenten zu identifizieren, und es verabsäumen, diese Abonnenten zuerst anzuschreiben, um eine positive Reputation aufzubauen. Widerstehen Sie dieser Versuchung! Langfristig erzielen Sie dadurch keine Vorteile.
 
@@ -152,4 +150,4 @@ Denken Sie daran: IP-Warming ist ein Marathon – kein Sprint!  Obwohl der Proze
 
 Je besser Ihre Versandpraktiken und je höher Ihre Reputationswerte bei ISPs sind, desto wahrscheinlicher ist es, dass Ihre E-Mails zugestellt werden. Das IP-Warming und die Anlaufphase sowie das Befolgen der Best Practices für die Konzeption Ihrer E-Mail-Kampagnen tragen zur Optimierung der Zustellung in den Posteingang bei.
 
-Unser globales Zustellbarkeitsteam ist Ihr Partner in diesem Prozess und hilft Ihnen in der IP-Warming-Phase.
+Unser globales Zustellbarkeitsteam ist Ihr Partner in diesem Prozess und hilft Ihnen während dieser IP-Warming-Phase, die Voraussetzungen für Ihren Erfolg zu schaffen.

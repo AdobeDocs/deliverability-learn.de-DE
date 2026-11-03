@@ -10,12 +10,12 @@ team: TM
 exl-id: 3dc3528b-13c8-4d18-afe1-b647bc5f8082
 TQID: https://experienceleague.adobe.com/W3-BNKyDVwl8aSlzrkmX-lwyxVeql6Y00cpzdLpbsuY
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -27,13 +27,11 @@ level_v2:
 topic_v2:
   - id: b4dd41a7-ccf8-4e9d-918e-acaab534a307
     internal-label: Data quality
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 168
+source-wordcount: '168'
 ht-degree: 4%
-
 ---
-
 # Erste Impressions – Aufnahme in die Liste und Begrüßungs-E-Mails
 
 Bei der Suche nach einer neuen Beziehung ist es entscheidend, einen guten ersten Eindruck zu machen. Ohne sie bekommt nichts, was man sagt oder tut, eine Chance. Die Beziehung zwischen einer Marke und denjenigen, die mit ihnen interagieren, ist nicht anders. Alles beginnt irgendwo. Und wenn es um die Ausführung eines E-Mail-Programms geht, beginnt es mit dem Sammeln von E-Mail-Adressen und dem Begrüßen dieser Abonnenten zu Ihrem Programm. Sehen wir uns an, wie Sie sich für ein erfolgreiches E-Mail-Programm einrichten können, indem Sie in diesen Bereichen einen guten ersten Eindruck machen.

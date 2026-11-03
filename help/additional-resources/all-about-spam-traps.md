@@ -8,12 +8,12 @@ team: ACS
 exl-id: 45cdcda0-70e4-47f4-8713-a834500e7881
 TQID: https://experienceleague.adobe.com/NsX4YXwncyoIMoPbzNY2YA0bwTmOccNt19GaBFVT4qk
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: c5f60233-d5ea-4453-a799-0ad258b4d399
     internal-label: Database
@@ -27,13 +27,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 442
+source-wordcount: '442'
 ht-degree: 100%
-
 ---
-
 # Alles über Spam-Fallen
 
 Eine [Spam-Falle](/help/metrics/spam-traps.md) ist eine technisch gültige Adresse, die keine Fehlermeldung auslöst, wenn E-Mails an sie gesendet werden. Die Hauptaufgabe von Spam-Fallen ist, Spammer oder Absender zu identifizieren, die über keine Verfahren zur Datenbereinigung verfügen.
@@ -58,16 +56,16 @@ Spam-Fallen zu identifizieren ist schwierig. Diese Adressen müssen anonym bleib
 
 Ihre Adressdatenbank enthält Spam-Fallen. Wie konnte das passieren? Die beiden Hauptgründe sind ein mangelhaftes Datenbereinigungsverfahren oder eine Fehlfunktion bei der Erfassung.
 
-Anhand dieser Fragen können Sie Ihre Verfahren überprüfen:
+Anhand dieser Punkte können Sie Ihre Verfahren überprüfen:
 
 * Fehlfunktion bei der Erfassung:
-   * Woher kommen Ihre E-Mail-Adressen? Wie viele Quellen werden zur Erfassung dieser Adressen verwendet? Können Sie sie identifizieren? Interne/Co-Registrierung?
-   * Funktioniert Ihr Opt-in-System ordnungsgemäß?
-   * Haben Sie die Domains und den Alias Ihrer Adressen überprüft? Sie können dies mit der Tabelle unten tun.
+  * Woher kommen Ihre E-Mail-Adressen? Wie viele Quellen werden zur Erfassung dieser Adressen verwendet? Können Sie sie identifizieren? Interne/Co-Registrierung?
+  * Funktioniert Ihr Opt-in-System ordnungsgemäß?
+  * Haben Sie die Domains und den Alias Ihrer Adressen überprüft? Tun Sie dies mit der unten stehenden Tabelle!
 * Verfahren zur Datenbereinigung:
-   * Wie sieht Ihr Verfahren bei inaktiven Adressen der letzten 12 Monate aus?
-   * Verhängen Sie eine Quarantäne bei Softbounces, indem Sie sie als „inaktive Benutzer“ kennzeichnen?
-   * Wann haben Sie das letzte Mal Ihre Datenbank gepflegt und versucht, sie zu bereinigen? Machen Sie es regelmäßig.
+  * Wie sieht Ihr Verfahren für inaktive Adressen in den letzten 12 Monaten aus?
+  * Verhängen Sie eine Quarantäne bei Softbounces, indem Sie sie als „inaktive Benutzer“ kennzeichnen?
+  * Wann haben Sie das letzte Mal Ihre Datenbank gepflegt und versucht, sie zu bereinigen? Machen Sie es regelmäßig.
 
 ## Zu vermeidende Aliase und Domains
 

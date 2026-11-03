@@ -8,12 +8,12 @@ team: ACS
 exl-id: 75538ef8-8e4b-4940-8d11-42ebd7c65e93
 TQID: https://experienceleague.adobe.com/IuB4Kumadr0JFhMkqgqNYFISZbiQcrDGB-bvlk-6oT4
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: c5f60233-d5ea-4453-a799-0ad258b4d399
     internal-label: Database
@@ -30,13 +30,11 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 124
+source-wordcount: '124'
 ht-degree: 33%
-
 ---
-
 # Zusätzliche Ressourcen - Übersicht
 
 ## Neue Funktionen
@@ -68,7 +66,7 @@ Darüber hinaus werden in diesem Abschnitt eine Reihe produktspezifischer Ressou
 
 **[!DNL Adobe Campaign]**
 
-* [Domain-Namen einrichten](../../help/additional-resources/ac-domain-name-setup.md)
+* [Einrichtung von Domain-Namen](../../help/additional-resources/ac-domain-name-setup.md)
 * [CSR- und SSL-Zertifikatanforderungsprozess](../../help/additional-resources/ac-ssl-certificate-request.md)
 * [Einrichten einer neuen Plattform](../../help/additional-resources/ac-starting-new-platform.md)
 * [Campaign Classic – Technische Empfehlungen](../../help/additional-resources/acc-technical-recommendations.md)
