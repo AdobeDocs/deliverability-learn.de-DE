@@ -45,7 +45,7 @@ SPF (Sender Policy Framework) ist ein Standard für die E-Mail-Authentifizierung
 
 >[!NOTE]
 >
->Sie können [dieses externe Tool) verwenden](https://www.kitterman.com/spf/validate.html) um einen SPF-Eintrag zu überprüfen.
+>Sie können [dieses externe Tool](https://www.kitterman.com/spf/validate.html) verwenden, um einen SPF-Eintrag zu überprüfen.
 
 SPF ist eine Technik, mit der Sie in gewissem Umfang sicherstellen können, dass der in einer E-Mail verwendete Domain-Name nicht gefälscht wird. Wenn eine Nachricht von einer Domain empfangen wird, wird der DNS-Server der Domain abgefragt. Die Antwort ist ein kurzer Datensatz (der SPF-Datensatz), der angibt, welche Server für das Senden von E-Mails von dieser Domain autorisiert sind. Wenn wir davon ausgehen, dass nur der Eigentümer der Domain über die Mittel verfügt, um diesen Datensatz zu ändern, können wir davon ausgehen, dass mit dieser Technik die Absenderadresse nicht gefälscht werden kann, zumindest nicht der Teil rechts von „@“.
 
@@ -53,11 +53,11 @@ In der endgültigen [RFC 4408-Spezifikation](https://www.rfc-editor.org/info/rfc
 
 Die Überprüfung des SPF ermöglicht eine Auswertung der Gültigkeit der Absender-Domain:
 
-* **None**: Es konnte keine Auswertung durchgeführt werden.
+* **Keine**: Es konnte keine Auswertung durchgeführt werden.
 * **Neutral**: Die abgefragte Domain ermöglicht keine Auswertung.
-* **Pass**: Die Domain wird als authentisch betrachtet.
+* **Bestanden**: Die Domain wird als authentisch betrachtet.
 * **Fehler**: Die Domain ist gefälscht und die Nachricht sollte abgelehnt werden.
-* **SoftFail**: Die Domain ist wahrscheinlich gefälscht, aber die Nachricht sollte nicht nur aufgrund dieses Ergebnisses abgelehnt werden.
+* **SoftFail**: Die Domain ist wahrscheinlich gefälscht, aber die Nachricht sollte nicht allein aufgrund dieses Ergebnisses abgelehnt werden.
 * **TempError**: Ein temporärer Fehler hat die Auswertung angehalten. Die Nachricht kann abgelehnt werden.
 * **PermError**: Die SPF-Einträge der Domain sind ungültig.
 
@@ -73,10 +73,10 @@ DKIM hat sozusagen die **DomainKeys**-Authentifizierung ersetzt.
 
 Für die Verwendung von DKIM müssen folgende Voraussetzungen gegeben sein:
 
-* **Sicherheit**: Verschlüsselung ist ein Schlüsselelement der DKIM. Um das Sicherheitsniveau der DKIM zu gewährleisten, ist 1024b die empfohlene Verschlüsselungsgröße. Niedrigere DKIM-Schlüssel werden von den meisten Zugriffsanbietern nicht als gültig erachtet.
-* **Reputation**: Die Reputation basiert auf der IP-Adresse und/oder der Domain, aber der weniger transparente DKIM-Selektor ist auch ein Schlüsselelement, das berücksichtigt werden muss. Die Auswahl des Selektors ist wichtig: Vermeiden Sie es, den „Standard“ beizubehalten, der von jedem verwendet werden könnte und daher eine schwache Reputation hat. Sie müssen einen anderen Selektor für **Aufbewahrungs- vs. Akquise-Kommunikation** und für die Authentifizierung implementieren.
+* **Sicherheit**: Die Verschlüsselung ist ein Schlüsselelement der DKIM. Um das Sicherheitsniveau der DKIM zu gewährleisten, ist 1024b die empfohlene Verschlüsselungsgröße. Niedrigere DKIM-Schlüssel werden von den meisten Zugriffsanbietern nicht als gültig erachtet.
+* **Reputation**: Die Reputation basiert auf der IP-Adresse und/oder der Domain, aber der weniger transparente DKIM-Selektor ist auch ein Schlüsselelement, das berücksichtigt werden muss. Die Auswahl des Selektors ist wichtig: Vermeiden Sie es, den „Standard“ beizubehalten, der von jedem verwendet werden könnte und daher eine schwache Reputation hat. Sie müssen einen anderen Selektor für **Aufbewahrungs- vs. Akquise-Nachrichten** und für die Authentifizierung implementieren.
 
-Weitere Informationen zu den Voraussetzungen für die Verwendung von DKIM finden Sie in [diesem Abschnitt](/help/additional-resources/acc-technical-recommendations.md#dkim-acc).
+Weitere Informationen zu den Voraussetzungen für die Verwendung von DKIM bei Campaign Classic finden Sie in [diesem Abschnitt](/help/additional-resources/acc-technical-recommendations.md#dkim-acc).
 
 ## DMARC {#dmarc}
 
